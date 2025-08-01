@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tech Blog Registration</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      margin: 20px;
+    }
+
+    .container {
+      max-width: 700px;
+      margin: auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      text-align: center;
+    }
+
+    form div {
+      margin-bottom: 15px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      font-size: 1em;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    input[type="radio"],
+    input[type="checkbox"] {
+      width: auto;
+      margin-right: 10px;
+    }
+
+    .form-buttons {
+      display: flex;
+      justify-content: space-between;
+    }
+
+    progress {
+      width: 100%;
+      height: 20px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Tech Blog Registration Form -->
+  <div class="container">
+    <h1>Tech Blog Registration</h1>
+    <form action="/serverlogic" method="post" enctype="multipart/form-data">
+      
+      <fieldset>
+        <legend>Personal Details</legend>
+        
+        <div>
+          <label for="fullname">Full Name:</label>
+          <input type="text" id="fullname" name="fullname" required placeholder="John Doe" autofocus maxlength="50">
+        </div>
+
+        <div>
+          <label for="email">Email Address:</label>
+          <input type="email" id="email" name="email" required placeholder="example@domain.com">
+        </div>
+
+        <div>
+          <label for="password">Password:</label>
+          <input type="password" id="password" name="password" required minlength="6" maxlength="20">
+        </div>
+
+        <div>
+          <label for="phone">Phone Number:</label>
+          <input type="tel" id="phone" name="phone" required pattern="[0-9]{10}" placeholder="1234567890">
+        </div>
+
+        <div>
+          <label for="dob">Date of Birth:</label>
+          <input type="date" id="dob" name="dob" required>
+        </div>
+
+        <div>
+          <label for="experience">Years of Experience:</label>
+          <input type="number" id="experience" name="experience" min="0" max="40" required>
+        </div>
+
+        <div>
+          <label for="portfolio">Portfolio Website:</label>
+          <input type="url" id="portfolio" name="portfolio" required placeholder="https://yourportfolio.com">
+        </div>
+
+        <div>
+          <label for="search-tech">Search Interest:</label>
+          <input type="search" id="search-tech" name="search-tech" required placeholder="Search your tech interests">
+        </div>
+
+        <div>
+          <label for="profile-pic">Upload Profile Picture:</label>
+          <input type="file" id="profile-pic" name="profile-pic" accept="image/*" required>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Preferences</legend>
+
+        <div>
+          <label>Preferred Role:</label>
+          <input type="radio" id="developer" name="role" value="Developer" required>
+          <label for="developer">Developer</label>
+          
+          <input type="radio" id="designer" name="role" value="Designer">
+          <label for="designer">Designer</label>
+        </div>
+
+        <div>
+          <label>Technologies You Use:</label>
+          <input type="checkbox" id="html" name="tech-html" value="HTML">
+          <label for="html">HTML</label>
+
+          <input type="checkbox" id="css" name="tech-css" value="CSS">
+          <label for="css">CSS</label>
+
+          <input type="checkbox" id="js" name="tech-js" value="JavaScript">
+          <label for="js">JavaScript</label>
+
+          <input type="checkbox" id="python" name="tech-python" value="Python">
+          <label for="python">Python</label>
+        </div>
+
+        <div>
+          <label for="country">Country:</label>
+          <select id="country" name="country" required>
+            <option value="">--Select Country--</option>
+            <option value="us">United States</option>
+            <option value="uk">United Kingdom</option>
+            <option value="in">India</option>
+            <option value="de">Germany</option>
+            <option value="au">Australia</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="bio">Short Bio:</label>
+          <textarea id="bio" name="bio" rows="4" placeholder="Write a short introduction..." required></textarea>
+        </div>
+
+        <div>
+          <label for="progress">Profile Completion:</label>
+          <progress id="progress" value="70" max="100"></progress>
+        </div>
+      </fieldset>
+
+      <div class="form-buttons">
+        <input type="submit" value="Register">
+        <input type="reset" value="Reset Form">
+      </div>
+    </form>
+  </div>
+</body>
+</html>
